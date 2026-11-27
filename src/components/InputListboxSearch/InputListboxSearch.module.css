@@ -1,0 +1,10 @@
+/* SearchBar's bottom stroke: inside, taking no space (Code › Rules) */
+.searchBar {
+  box-shadow: inset 0 calc(-1 * var(--stroke-default)) 0 var(--color-input-border-default);
+}
+
+/* The browser's own clear button and search decoration aren't in the design */
+.searchBar input::-webkit-search-cancel-button,
+.searchBar input::-webkit-search-decoration {
+  appearance: none;
+}

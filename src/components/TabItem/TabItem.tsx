@@ -14,8 +14,8 @@ export type TabItemProps =
 
 const classes = (selected?: boolean, className?: string) =>
   cx(
-    'inline-flex shrink-0 items-center justify-center py-sm text-misc-14-100 transition-[color] duration-move ease-move',
-    selected ? 'text-ui-link-selected' : 'text-ui-link-default hover:text-ui-link-hover active:text-ui-link-pressed active:duration-micro active:ease-micro',
+    'inline-flex shrink-0 items-center justify-center py-sm text-misc-14-100 transition-[color] duration-(--duration-move) ease-move',
+    selected ? 'text-ui-link-selected' : 'text-ui-link-default hover:text-ui-link-hover active:text-ui-link-pressed active:duration-(--duration-micro) active:ease-micro',
     focusRing(),
     className,
   )
@@ -24,7 +24,7 @@ const classes = (selected?: boolean, className?: string) =>
 const underline = (selected?: boolean) => (
   <span
     aria-hidden="true"
-    className={cx('absolute inset-x-0 bottom-0 h-(--stroke-default) bg-ui-link-selected transition-opacity duration-move ease-move', selected ? 'opacity-100' : 'opacity-0')}
+    className={cx('absolute inset-x-0 bottom-0 h-(--stroke-default) bg-ui-link-selected transition-opacity duration-(--duration-move) ease-move', selected ? 'opacity-100' : 'opacity-0')}
   />
 )
 

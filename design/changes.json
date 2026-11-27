@@ -1,1 +1,5 @@
-{ "v": 1, "changes": [] }
+{ "v": 1, "changes": [
+  { "id": "c-20261127-1", "kind": "note", "sets": [{ "id": "14151:36491", "hash": "2493678079" }],
+    "text": "Input/Listbox: Content max height 232px (Empty: 320px) is a raw value. Code uses space/12xl (160px) until there's a variable for it, e.g. size/listbox/max-height.",
+    "why": "Every value is a variable (Code › Rules); 232px has none, so code can't match Figma without a raw value." }
+] }

@@ -19,13 +19,13 @@ export const iconSize: Record<ButtonSize, IconSize> = { Md: 'sm', Sm: 'xs' }
 
 const base = cx(
   'group inline-flex shrink-0 items-center justify-center inset-ring-(length:--stroke-default) disabled:pointer-events-none',
-  'transition-[color,background-color,box-shadow] duration-move ease-move active:duration-micro active:ease-micro',
+  'transition-[color,background-color,box-shadow] duration-(--duration-move) ease-move active:duration-(--duration-micro) active:ease-micro',
   focusRing(),
 )
 
 // The label's and icons' lift on hover (Default → Hover: translate: 0 -space/4xs), back on press
 const lift =
-  'transition-[translate] duration-move ease-move group-hover:-translate-y-4xs group-active:translate-y-0 group-active:duration-micro group-active:ease-micro'
+  'transition-[translate] duration-(--duration-move) ease-move group-hover:-translate-y-4xs group-active:translate-y-0 group-active:duration-(--duration-micro) group-active:ease-micro'
 
 export function ButtonBase({ colors, className, type = 'button', children, ...rest }: NativeButton & { colors: ButtonColors; children: ReactNode }) {
   return (

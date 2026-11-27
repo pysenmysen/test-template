@@ -10,3 +10,7 @@ export const focusRing = (rounded = 'after:rounded-focus') => `relative outline-
 /** On a field's InputContainer, around a text input inside it: a text field matches :focus-visible on a click too,
  *  so its ring also needs keyboard focus (data-input="keyboard" on <html>, src/components/Focus/inputModality.ts). */
 export const fieldFocusRing = `${ring} after:rounded-xs keyboard:has-focus-visible:after:opacity-100`
+
+/** On a field's InputContainer that is itself the focusable element (a select's combobox): the same keyboard rule,
+ *  so a field's Focus (its border) and Focus visible (the ring) stay apart. */
+export const fieldSelfFocusRing = `relative outline-none ${ring} after:rounded-xs keyboard:focus-visible:after:opacity-100`

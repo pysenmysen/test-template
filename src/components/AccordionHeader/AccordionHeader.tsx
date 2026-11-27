@@ -20,7 +20,7 @@ export function AccordionHeader({ headerLabel, icon, className, type = 'button',
       type={type}
       className={cx(
         'group flex items-start gap-sm py-sm text-start text-misc-14-100-uc',
-        'text-ui-link-default hover:text-ui-link-hover active:text-ui-link-pressed transition-[color] duration-micro ease-micro active:duration-move active:ease-move',
+        'text-ui-link-default hover:text-ui-link-hover active:text-ui-link-pressed transition-[color] duration-(--duration-micro) ease-micro active:duration-(--duration-move) active:ease-move',
         focusRing(),
         className,
       )}
@@ -29,7 +29,7 @@ export function AccordionHeader({ headerLabel, icon, className, type = 'button',
       <span className="min-w-0 flex-1">{headerLabel}</span>
       <span
         data-icon-size="sm"
-        className="inline-flex shrink-0 transition-[translate] duration-micro ease-micro group-hover:-translate-x-xs group-active:translate-x-0 group-active:duration-move group-active:ease-move"
+        className="inline-flex shrink-0 transition-[translate] duration-(--duration-micro) ease-micro group-hover:-translate-x-xs group-active:translate-x-0 group-active:duration-(--duration-move) group-active:ease-move"
       >
         {typeof icon === 'string' ? <Icon name={icon} size="sm" /> : icon}
       </span>

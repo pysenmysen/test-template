@@ -18,8 +18,8 @@ export function BreadcrumbTrail({ trailContainer, active, className }: Breadcrum
   return (
     <nav aria-label="Breadcrumb" className={cx('w-full', className)}>
       <ol className="flex w-full items-center gap-2xs">
-        {trailContainer?.map((c) => (
-          <li key={c.href} className="flex shrink-0">
+        {trailContainer?.map((c, i) => (
+          <li key={`${i}-${c.label}`} className="flex shrink-0">
             <BreadcrumbItem label={c.label} href={c.href} />
           </li>
         ))}

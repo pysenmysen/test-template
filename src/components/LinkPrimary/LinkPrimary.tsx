@@ -23,7 +23,7 @@ export function LinkPrimary({ label, leftIcon, rightIcon, disabled, href, classN
       aria-disabled={disabled || undefined}
       className={cx(
         'inline-flex items-center gap-sm py-sm text-misc-14-100',
-        'transition-[color] duration-move ease-move active:duration-micro active:ease-micro',
+        'transition-[color] duration-(--duration-move) ease-move active:duration-(--duration-micro) active:ease-micro',
         disabled ? 'text-ui-link-disabled' : 'text-ui-link-default hover:text-ui-link-hover active:text-ui-link-pressed',
         focusRing(),
         className,

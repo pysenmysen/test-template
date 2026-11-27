@@ -14,12 +14,12 @@ export type BreadcrumbItemProps = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, 
 
 // Long text: truncates on one line (Anatomy)
 const truncate = 'min-w-0 overflow-x-clip text-ellipsis whitespace-nowrap'
-const step = 'transition-[translate] duration-micro ease-micro'
+const step = 'transition-[translate] duration-(--duration-micro) ease-micro'
 
 export function BreadcrumbItem({ label, current, href, className, ...rest }: BreadcrumbItemProps) {
   if (current)
     return (
-      <span aria-current="page" className={cx('flex h-size-tap-min min-w-0 items-center text-misc-14-100 text-ui-link-breadcrumb-current', className)}>
+      <span aria-current="page" className={cx('inline-flex h-size-tap-min max-w-full min-w-0 items-center text-misc-14-100 text-ui-link-breadcrumb-current', className)}>
         <span className={truncate}>{label}</span>
       </span>
     )
@@ -27,8 +27,8 @@ export function BreadcrumbItem({ label, current, href, className, ...rest }: Bre
     <a
       href={href}
       className={cx(
-        'group flex h-size-tap-min min-w-0 items-center gap-2xs text-misc-14-100',
-        'text-ui-link-breadcrumb-default hover:text-ui-link-breadcrumb-hover active:text-ui-link-breadcrumb-pressed transition-[color] duration-micro ease-micro',
+        'group inline-flex h-size-tap-min max-w-full min-w-0 items-center gap-2xs text-misc-14-100',
+        'text-ui-link-breadcrumb-default hover:text-ui-link-breadcrumb-hover active:text-ui-link-breadcrumb-pressed transition-[color] duration-(--duration-micro) ease-micro',
         focusRing(),
         className,
       )}

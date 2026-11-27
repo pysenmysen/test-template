@@ -22,7 +22,7 @@ export type AccordionDefaultProps = {
   className?: string
 }
 
-const fade = 'transition-opacity duration-move ease-move'
+const fade = 'transition-opacity duration-(--duration-move) ease-move'
 
 // Up / Down / Home / End between the headers of accordions stacked in one container, without wrapping
 function moveFocus(e: KeyboardEvent<HTMLButtonElement>) {
@@ -75,11 +75,11 @@ export function AccordionDefault({ header, children, open: value, defaultOpen = 
         aria-labelledby={`${id}-header`}
         inert={!open}
         className={cx(
-          'grid transition-[grid-template-rows,visibility] duration-move ease-move',
+          'grid transition-[grid-template-rows,visibility] duration-(--duration-move) ease-move',
           open ? 'visible grid-rows-1fr' : 'invisible grid-rows-0fr',
         )}
       >
-        <div className={cx('min-h-0 overflow-clip clip-focus-margin', fade, open ? 'opacity-100' : 'opacity-0')}>
+        <div className={cx('min-h-0 clip-focus-margin', fade, open ? 'opacity-100' : 'opacity-0')}>
           <div className="flex flex-col items-start pb-sm">{children}</div>
         </div>
       </div>
