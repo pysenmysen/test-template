@@ -1,0 +1,7 @@
+<svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="show-sm-stroke0_13121_9758" fill="white">
+<path d="M6 2C2.68629 2 0 6 0 6C0 6 2.68629 10 6 10C9.31371 10 12 6 12 6C12 6 9.31371 2 6 2Z"/>
+</mask>
+<path d="M0 6C0 6 2.68629 2 6 2C9.31371 2 12 6 12 6C12 6 9.31371 10 6 10C2.68629 10 0 6 0 6Z" stroke-width="2" stroke="currentColor" mask="url(#show-sm-stroke0_13121_9758)"/>
+<circle cx="6" cy="6" r="1.5" stroke="currentColor"/>
+</svg>

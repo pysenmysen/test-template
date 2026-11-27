@@ -1,1 +1,1811 @@
-{ "export": 2, "sets": [] }
+{
+ "export": 2,
+ "grebfig": "1.30.0",
+ "exported": "2026-11-27T07:43:30.040Z",
+ "file": "OjDXcNZAXrty1S6eWJtO5v",
+ "client": "E-com [Template 2.0][WIP]",
+ "specs": [
+  {
+   "name": "Code",
+   "file": "foundations.md",
+   "id": "13690:18392",
+   "hash": "2361285149",
+   "stale": true
+  },
+  {
+   "name": "Primitives",
+   "file": "foundations.md",
+   "id": "14113:71849",
+   "hash": "820243263",
+   "stale": false
+  },
+  {
+   "name": "Themes",
+   "file": "foundations.md",
+   "id": "14113:72046",
+   "hash": "1995818446",
+   "stale": true
+  },
+  {
+   "name": "Gradients & effects",
+   "file": "foundations.md",
+   "id": "14113:72736",
+   "hash": "1467712689",
+   "stale": true
+  },
+  {
+   "name": "Typography",
+   "file": "foundations.md",
+   "id": "13602:3970",
+   "hash": "163004548",
+   "stale": false
+  },
+  {
+   "name": "Grid & breakpoints",
+   "file": "foundations.md",
+   "id": "13602:3870",
+   "hash": "2129311916",
+   "stale": false
+  },
+  {
+   "name": "Spacing & sizing",
+   "file": "foundations.md",
+   "id": "14102:68076",
+   "hash": "2280682523",
+   "stale": false
+  },
+  {
+   "name": "Switches",
+   "file": "foundations.md",
+   "id": "14102:67695",
+   "hash": "3921321614",
+   "stale": false
+  },
+  {
+   "name": "Motion & interaction",
+   "file": "foundations.md",
+   "id": "14099:62754",
+   "hash": "2516952837",
+   "stale": false
+  },
+  {
+   "name": "Focus",
+   "file": "foundations.md",
+   "id": "14102:68274",
+   "hash": "1371196523",
+   "stale": false
+  },
+  {
+   "name": "Buttons",
+   "file": "foundations.md",
+   "id": "13971:55607",
+   "hash": "3295609231",
+   "stale": false
+  },
+  {
+   "name": "Links",
+   "file": "foundations.md",
+   "id": "13971:56810",
+   "hash": "3449357496",
+   "stale": false
+  },
+  {
+   "name": "Tabs",
+   "file": "foundations.md",
+   "id": "14019:19229",
+   "hash": "2864462897",
+   "stale": false
+  },
+  {
+   "name": "Accordions",
+   "file": "foundations.md",
+   "id": "14029:31844",
+   "hash": "1892978205",
+   "stale": false
+  },
+  {
+   "name": "Inputs",
+   "file": "foundations.md",
+   "id": "14113:82177",
+   "hash": "1881222168",
+   "stale": false
+  },
+  {
+   "name": "Selection",
+   "file": "foundations.md",
+   "id": "14113:82180",
+   "hash": "950753642",
+   "stale": false
+  },
+  {
+   "name": "Forms",
+   "file": "foundations.md",
+   "id": "14113:82183",
+   "hash": "3833369604",
+   "stale": false
+  },
+  {
+   "name": "Brand assets",
+   "file": "assets.md",
+   "id": "13743:7320",
+   "hash": "3075264061",
+   "stale": false
+  },
+  {
+   "name": "Icons",
+   "file": "foundations.md",
+   "id": "13742:7276",
+   "hash": "3526635823",
+   "stale": false
+  },
+  {
+   "name": "Button/Primary",
+   "file": "components.md",
+   "slice": "design/components/button-primary.md",
+   "id": "14134:89250",
+   "hash": "478498114",
+   "page": "Actions"
+  },
+  {
+   "name": "Button/PrimaryIcon",
+   "file": "components.md",
+   "slice": "design/components/button-primaryicon.md",
+   "id": "14029:30157",
+   "hash": "183245113",
+   "page": "Actions"
+  },
+  {
+   "name": "Button/Secondary",
+   "file": "components.md",
+   "slice": "design/components/button-secondary.md",
+   "id": "14029:30269",
+   "hash": "1189023760",
+   "page": "Actions"
+  },
+  {
+   "name": "Button/SecondaryIcon",
+   "file": "components.md",
+   "slice": "design/components/button-secondaryicon.md",
+   "id": "14029:30739",
+   "hash": "3678165703",
+   "page": "Actions"
+  },
+  {
+   "name": "Link/Primary",
+   "file": "components.md",
+   "slice": "design/components/link-primary.md",
+   "id": "14029:31312",
+   "hash": "65980754",
+   "page": "Actions"
+  },
+  {
+   "name": "Breadcrumb/Trail",
+   "file": "components.md",
+   "slice": "design/components/breadcrumb-trail.md",
+   "id": "14029:31506",
+   "hash": "169307328",
+   "page": "Actions"
+  },
+  {
+   "name": "Breadcrumb/Item",
+   "file": "components.md",
+   "slice": "design/components/breadcrumb-item.md",
+   "id": "14029:31589",
+   "hash": "4113040108",
+   "page": "Actions"
+  },
+  {
+   "name": "Tab/Bar",
+   "file": "components.md",
+   "slice": "design/components/tab-bar.md",
+   "id": "14029:31870",
+   "hash": "29560468",
+   "page": "Actions"
+  },
+  {
+   "name": "Tab/Item",
+   "file": "components.md",
+   "slice": "design/components/tab-item.md",
+   "id": "14029:31948",
+   "hash": "4127297376",
+   "page": "Actions"
+  },
+  {
+   "name": "Accordion/Default",
+   "file": "components.md",
+   "slice": "design/components/accordion-default.md",
+   "id": "14048:37815",
+   "hash": "1947618503",
+   "page": "Actions"
+  },
+  {
+   "name": "Accordion/Header",
+   "file": "components.md",
+   "slice": "design/components/accordion-header.md",
+   "id": "13971:57692",
+   "hash": "3278460436",
+   "page": "Actions"
+  },
+  {
+   "name": "Input/Textfield",
+   "file": "components.md",
+   "slice": "design/components/input-textfield.md",
+   "id": "14151:33351",
+   "hash": "416117862",
+   "page": "Form & inputs "
+  },
+  {
+   "name": "Input/Password",
+   "file": "components.md",
+   "slice": "design/components/input-password.md",
+   "id": "14151:33594",
+   "hash": "3206080009",
+   "page": "Form & inputs "
+  },
+  {
+   "name": "Input/Phone",
+   "file": "components.md",
+   "slice": "design/components/input-phone.md",
+   "id": "14151:33951",
+   "hash": "677368810",
+   "page": "Form & inputs "
+  },
+  {
+   "name": "Input/Select",
+   "file": "components.md",
+   "slice": "design/components/input-select.md",
+   "id": "14151:35097",
+   "hash": "3683879168",
+   "page": "Form & inputs "
+  },
+  {
+   "name": "Input/Listbox",
+   "file": "components.md",
+   "slice": "design/components/input-listbox.md",
+   "id": "14151:36618",
+   "hash": "4271043049",
+   "page": "Form & inputs "
+  },
+  {
+   "name": "Input/Listbox/Option",
+   "file": "components.md",
+   "slice": "design/components/input-listbox-option.md",
+   "id": "14151:36237",
+   "hash": "1874540162",
+   "page": "Form & inputs "
+  },
+  {
+   "name": "Input/Listbox/Search",
+   "file": "components.md",
+   "slice": "design/components/input-listbox-search.md",
+   "id": "14151:36352",
+   "hash": "818663666",
+   "page": "Form & inputs "
+  }
+ ],
+ "sets": [
+  {
+   "name": "Focus",
+   "id": "13081:9704",
+   "spec": "14102:68274",
+   "hash": "140672517",
+   "page": "Foundations",
+   "width": "hug"
+  },
+  {
+   "name": "Button/Primary/Md",
+   "id": "14134:89161",
+   "spec": "14134:89250",
+   "hash": "2851973745",
+   "page": "Actions",
+   "width": "both",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Left icon",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "widths": [
+       "hug",
+       "fill"
+      ]
+     },
+     {
+      "title": "Right icon",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "widths": [
+       "hug",
+       "fill"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Left icon",
+      "text": "buttonLabel",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     },
+     {
+      "title": "Right icon",
+      "text": "buttonLabel",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Button/Primary/Sm",
+   "id": "14134:89178",
+   "spec": "14134:89250",
+   "hash": "2417895142",
+   "page": "Actions",
+   "width": "both",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Left icon",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "widths": [
+       "hug",
+       "fill"
+      ]
+     },
+     {
+      "title": "Right icon",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "widths": [
+       "hug",
+       "fill"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Left icon",
+      "text": "buttonLabel",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     },
+     {
+      "title": "Right icon",
+      "text": "buttonLabel",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Button/PrimaryIcon/Md",
+   "id": "14029:29080",
+   "spec": "14029:30157",
+   "hash": "1287543777",
+   "page": "Actions",
+   "width": "hug",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Default",
+      "props": {},
+      "widths": [
+       "hug"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "Button/PrimaryIcon/Sm",
+   "id": "14029:29089",
+   "spec": "14029:30157",
+   "hash": "3868763520",
+   "page": "Actions",
+   "width": "hug",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Default",
+      "props": {},
+      "widths": [
+       "hug"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "Button/Secondary/Md",
+   "id": "14029:29470",
+   "spec": "14029:30269",
+   "hash": "3280187098",
+   "page": "Actions",
+   "width": "both",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Left icon",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "widths": [
+       "hug",
+       "fill"
+      ]
+     },
+     {
+      "title": "Right icon",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "widths": [
+       "hug",
+       "fill"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Left icon",
+      "text": "buttonLabel",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     },
+     {
+      "title": "Right icon",
+      "text": "buttonLabel",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Button/Secondary/Sm",
+   "id": "14029:29487",
+   "spec": "14029:30269",
+   "hash": "3430353337",
+   "page": "Actions",
+   "width": "both",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Left icon",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "widths": [
+       "hug",
+       "fill"
+      ]
+     },
+     {
+      "title": "Right icon",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "widths": [
+       "hug",
+       "fill"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Left icon",
+      "text": "buttonLabel",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     },
+     {
+      "title": "Right icon",
+      "text": "buttonLabel",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Button/SecondaryIcon/Md",
+   "id": "14029:29557",
+   "spec": "14029:30739",
+   "hash": "3591301644",
+   "page": "Actions",
+   "width": "hug",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Default",
+      "props": {},
+      "widths": [
+       "hug"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "Button/SecondaryIcon/Sm",
+   "id": "14029:29566",
+   "spec": "14029:30739",
+   "hash": "2718225747",
+   "page": "Actions",
+   "width": "hug",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Default",
+      "props": {},
+      "widths": [
+       "hug"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "Link/Primary",
+   "id": "14029:31201",
+   "spec": "14029:31312",
+   "hash": "1938221206",
+   "page": "Actions",
+   "width": "hug",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Left icon",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "widths": [
+       "hug"
+      ]
+     },
+     {
+      "title": "Right icon",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "widths": [
+       "hug"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Short and long label, left icon",
+      "props": {
+       "showLeftIcon": true,
+       "showRightIcon": false
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     },
+     {
+      "title": "Short and long label, right icon",
+      "props": {
+       "showLeftIcon": false,
+       "showRightIcon": true
+      },
+      "short": "Buy",
+      "long": "A little too long label for button"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Breadcrumb/Trail",
+   "id": "14029:31245",
+   "spec": "14029:31506",
+   "hash": "3166848817",
+   "page": "Actions",
+   "width": "fill",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Without trail container",
+      "props": {
+       "showTrailContainer": false
+      }
+     },
+     {
+      "title": "Min items (1)",
+      "slot": "trailContainer",
+      "count": 1
+     },
+     {
+      "title": "Max items (4)",
+      "slot": "trailContainer",
+      "count": 4
+     }
+    ]
+   }
+  },
+  {
+   "name": "Breadcrumb/Item",
+   "id": "14029:31254",
+   "spec": "14029:31589",
+   "hash": "2993255626",
+   "page": "Actions",
+   "width": "hug",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Current"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Default",
+      "props": {},
+      "widths": [
+       "hug"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Short and long label, default",
+      "props": {},
+      "short": "Buy",
+      "long": "A little too long label for button"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Tab/Bar",
+   "id": "13971:57433",
+   "spec": "14029:31870",
+   "hash": "627697845",
+   "page": "Actions",
+   "width": "fill",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Min items (2)",
+      "slot": "tabContainer",
+      "count": 2
+     },
+     {
+      "title": "Max items (4)",
+      "slot": "tabContainer",
+      "count": 4
+     }
+    ]
+   }
+  },
+  {
+   "name": "Tab/Item",
+   "id": "13971:57524",
+   "spec": "14029:31948",
+   "hash": "3688753419",
+   "page": "Actions",
+   "width": "hug",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed",
+     "Selected"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Default",
+      "props": {},
+      "widths": [
+       "hug"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Short and long label, default",
+      "props": {},
+      "short": "Buy",
+      "long": "A much longer label than usual to see how the component handles overflow"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Accordion/Default",
+   "id": "14048:37725",
+   "spec": "14048:37815",
+   "hash": "1022381711",
+   "page": "Actions",
+   "width": "fill",
+   "showcase": {
+    "cell": 268,
+    "stateProp": "open",
+    "states": [
+     "Closed",
+     "Open"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Min items (2)",
+      "state": "Closed",
+      "slot": "accordionSlot",
+      "count": 2,
+      "states": [
+       "Closed",
+       "Open"
+      ]
+     },
+     {
+      "title": "Max items (12)",
+      "slot": "accordionSlot",
+      "count": 12,
+      "states": [
+       "Closed",
+       "Open"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Accordion/Header/Md",
+   "id": "13971:57778",
+   "spec": "13971:57692",
+   "hash": "276799710",
+   "page": "Actions",
+   "width": "both",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Pressed"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "Default",
+      "props": {},
+      "widths": [
+       "fill"
+      ]
+     },
+     {
+      "title": "Focus",
+      "focusVisible": true
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Short and long label, default",
+      "props": {},
+      "short": "Buy",
+      "long": "A much longer label than usual to see how the component handles overflow"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Input/Textfield",
+   "id": "14151:29856",
+   "spec": "14151:33351",
+   "hash": "2398517068",
+   "page": "Form & inputs ",
+   "width": "fill",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Focus",
+     "Error",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "switches": [
+     {
+      "title": "Desktop",
+      "hint": "input/font-size 14px"
+     },
+     {
+      "title": "Mobile",
+      "hint": "input/font-size 16px"
+     }
+    ],
+    "variants": [
+     {
+      "title": "Message",
+      "props": {
+       "showMessage": true
+      }
+     },
+     {
+      "title": "Without message",
+      "props": {
+       "showMessage": false
+      }
+     },
+     {
+      "title": "Focus visible",
+      "state": "focus",
+      "focusVisible": true
+     },
+     {
+      "title": "Empty"
+     },
+     {
+      "title": "Required",
+      "mark": "*"
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Input label",
+      "text": "inputLabel",
+      "props": {
+       "showMessage": true
+      },
+      "short": "Label",
+      "long": "A much longer label than usual to see how the component handles overflow"
+     },
+     {
+      "title": "User input",
+      "text": "userInput",
+      "props": {
+       "showMessage": true
+      },
+      "short": "customer@gmail.com",
+      "long": "firstname.lastname.with.a.long.address@example-company.com"
+     },
+     {
+      "title": "Message",
+      "text": "message",
+      "props": {
+       "showMessage": true
+      },
+      "short": "For delivery updates only",
+      "long": "A longer message than usual, to see how the message wraps under the field when it needs more than one line"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Input/Password",
+   "id": "14151:29787",
+   "spec": "14151:33594",
+   "hash": "1955096928",
+   "page": "Form & inputs ",
+   "width": "fill",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Focus",
+     "Error",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "switches": [
+     {
+      "title": "Desktop",
+      "hint": "input/font-size 14px"
+     },
+     {
+      "title": "Mobile",
+      "hint": "input/font-size 16px"
+     }
+    ],
+    "variants": [
+     {
+      "title": "Message",
+      "props": {
+       "showMessage": true
+      }
+     },
+     {
+      "title": "Without message",
+      "props": {
+       "showMessage": false
+      }
+     },
+     {
+      "title": "Focus visible",
+      "state": "focus",
+      "focusVisible": true
+     },
+     {
+      "title": "Empty"
+     },
+     {
+      "title": "Revealed"
+     },
+     {
+      "title": "Required",
+      "mark": "*"
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Input label",
+      "text": "inputLabel",
+      "props": {
+       "showMessage": true
+      },
+      "short": "Password*",
+      "long": "A much longer label than usual to see how the component handles overflow"
+     },
+     {
+      "title": "User password",
+      "text": "userPassword",
+      "props": {
+       "showMessage": true
+      },
+      "short": "••••••••••••",
+      "long": "••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••"
+     },
+     {
+      "title": "Message",
+      "text": "message",
+      "props": {
+       "showMessage": true
+      },
+      "short": "At least 8 characters",
+      "long": "A longer message than usual, to see how the message wraps under the field when it needs more than one line"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Input/Phone",
+   "id": "14151:32908",
+   "spec": "14151:33951",
+   "hash": "3543825906",
+   "page": "Form & inputs ",
+   "width": "fill",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Focus",
+     "Error",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "switches": [
+     {
+      "title": "Desktop",
+      "hint": "input/font-size 14px"
+     },
+     {
+      "title": "Mobile",
+      "hint": "input/font-size 16px"
+     }
+    ],
+    "variants": [
+     {
+      "title": "Message",
+      "props": {
+       "showMessage": true
+      }
+     },
+     {
+      "title": "Without message",
+      "props": {
+       "showMessage": false
+      }
+     },
+     {
+      "title": "Focus visible",
+      "state": "focus",
+      "focusVisible": true
+     },
+     {
+      "title": "Empty"
+     },
+     {
+      "title": "Required",
+      "mark": "*"
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Input label",
+      "text": "inputLabel",
+      "props": {
+       "showMessage": true
+      },
+      "short": "Phone",
+      "long": "A much longer label than usual to see how the component handles overflow"
+     },
+     {
+      "title": "User input",
+      "text": "userInput",
+      "props": {
+       "showMessage": true
+      },
+      "short": "79 000 00 00",
+      "long": "79 000 00 00 79 000 00 00 79 000 00 00 79 000 00 00"
+     },
+     {
+      "title": "Message",
+      "text": "message",
+      "props": {
+       "showMessage": true
+      },
+      "short": "For delivery updates",
+      "long": "A longer message than usual, to see how the message wraps under the field when it needs more than one line"
+     },
+     {
+      "title": "Open",
+      "state": "focus",
+      "open": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "Input/Select",
+   "id": "14151:32999",
+   "spec": "14151:35097",
+   "hash": "1532594129",
+   "page": "Form & inputs ",
+   "width": "fill",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Focus",
+     "Error",
+     "Disabled"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "switches": [
+     {
+      "title": "Desktop",
+      "hint": "input/font-size 14px"
+     },
+     {
+      "title": "Mobile",
+      "hint": "input/font-size 16px"
+     }
+    ],
+    "variants": [
+     {
+      "title": "With message and country code",
+      "props": {
+       "showMessage": true,
+       "showCountryCode": true
+      }
+     },
+     {
+      "title": "Without message and country code",
+      "props": {
+       "showMessage": false,
+       "showCountryCode": false
+      }
+     },
+     {
+      "title": "Message",
+      "props": {
+       "showMessage": true,
+       "showCountryCode": false
+      }
+     },
+     {
+      "title": "Country code",
+      "props": {
+       "showMessage": false,
+       "showCountryCode": true
+      }
+     },
+     {
+      "title": "Focus visible",
+      "state": "focus",
+      "focusVisible": true
+     },
+     {
+      "title": "Empty"
+     },
+     {
+      "title": "Required",
+      "mark": "*"
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Input label",
+      "text": "inputLabel",
+      "props": {
+       "showMessage": true,
+       "showCountryCode": true
+      },
+      "short": "Label",
+      "long": "A much longer label than usual to see how the component handles overflow"
+     },
+     {
+      "title": "Placeholder",
+      "text": "placeholder",
+      "props": {
+       "showMessage": true,
+       "showCountryCode": true
+      },
+      "short": "Select country",
+      "long": "A much longer placeholder than usual, to see how the field handles it"
+     },
+     {
+      "title": "User selection",
+      "text": "userSelection",
+      "props": {
+       "showMessage": true,
+       "showCountryCode": true
+      },
+      "short": "United Kingdom",
+      "long": "A much longer selection than usual, to see how the field handles it"
+     },
+     {
+      "title": "Message",
+      "text": "message",
+      "props": {
+       "showMessage": true,
+       "showCountryCode": true
+      },
+      "short": "Select a delivery country",
+      "long": "A longer message than usual, to see how the message wraps under the field when it needs more than one line"
+     },
+     {
+      "title": "Open",
+      "state": "focus",
+      "open": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "Input/Listbox",
+   "id": "14151:36491",
+   "spec": "14151:36618",
+   "hash": "2493678079",
+   "page": "Form & inputs ",
+   "width": "hug",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Options",
+     "Empty"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "With search bar",
+      "props": {
+       "showSearchBar": true
+      }
+     },
+     {
+      "title": "Without search bar",
+      "props": {
+       "showSearchBar": false
+      }
+     },
+     {
+      "title": "Content: Empty",
+      "variant": {
+       "Content": "Empty"
+      }
+     },
+     {
+      "title": "Min items (2)",
+      "slot": "options",
+      "count": 2
+     }
+    ]
+   }
+  },
+  {
+   "name": "Input/Listbox/Option",
+   "id": "14151:33174",
+   "spec": "14151:36237",
+   "hash": "2511004645",
+   "page": "Form & inputs ",
+   "width": "fill",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Disabled",
+     "Selected"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "variants": [
+     {
+      "title": "With country code and flag",
+      "props": {
+       "showCountryCode": true,
+       "showFlag": true
+      }
+     },
+     {
+      "title": "Without country code and flag",
+      "props": {
+       "showCountryCode": false,
+       "showFlag": false
+      }
+     },
+     {
+      "title": "Country code",
+      "props": {
+       "showCountryCode": true,
+       "showFlag": false
+      }
+     },
+     {
+      "title": "Flag",
+      "props": {
+       "showCountryCode": false,
+       "showFlag": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Input/Listbox/Search",
+   "id": "14151:33202",
+   "spec": "14151:36352",
+   "hash": "2747188066",
+   "page": "Form & inputs ",
+   "width": "fill",
+   "showcase": {
+    "cell": 268,
+    "states": [
+     "Default",
+     "Hover",
+     "Focus"
+    ],
+    "modes": [
+     "Dark"
+    ],
+    "switches": [
+     {
+      "title": "Desktop",
+      "hint": "input/font-size 14px"
+     },
+     {
+      "title": "Mobile",
+      "hint": "input/font-size 16px"
+     }
+    ],
+    "behaviour": [
+     {
+      "title": "Placeholder",
+      "text": "placeholder",
+      "long": "A much longer placeholder than usual, to see how the field handles it"
+     },
+     {
+      "title": "User input",
+      "state": "focus",
+      "text": "userInput",
+      "long": "A much longer input than usual, to see how the field handles it"
+     }
+    ]
+   }
+  }
+ ],
+ "layout": {
+  "maxWidth": null,
+  "grid": [
+   {
+    "platform": "Mobile",
+    "width": 390
+   },
+   {
+    "platform": "Tablet",
+    "width": 768
+   },
+   {
+    "platform": "Desktop",
+    "width": 1536
+   }
+  ],
+  "overlay": [
+   {
+    "platform": "Mobile",
+    "width": 390,
+    "height": 340,
+    "panel": [
+     0,
+     170,
+     390,
+     170
+    ]
+   },
+   {
+    "platform": "Tablet",
+    "width": 768,
+    "height": 340,
+    "panel": [
+     0,
+     0,
+     384,
+     340
+    ]
+   },
+   {
+    "platform": "Desktop",
+    "width": 1640,
+    "height": 340,
+    "panel": [
+     0,
+     0,
+     512,
+     340
+    ]
+   }
+  ]
+ },
+ "names": {
+  "--color-base-black": "color/base/black",
+  "--color-base-gray-800": "color/base/gray/800",
+  "--color-base-gray-700": "color/base/gray/700",
+  "--color-base-gray-600": "color/base/gray/600",
+  "--color-base-gray-400": "color/base/gray/400",
+  "--color-base-gray-300": "color/base/gray/300",
+  "--color-base-gray-200": "color/base/gray/200",
+  "--color-base-gray-100": "color/base/gray/100",
+  "--color-base-white": "color/base/white",
+  "--color-brand-blue-blue": "color/brand/blue/blue",
+  "--color-brand-blue-50": "color/brand/blue/50",
+  "--color-base-black-50": "color/base/black/50",
+  "--color-base-black-25": "color/base/black/25",
+  "--color-base-black-0": "color/base/black/0",
+  "--color-semantic-green-500": "color/semantic/green/500",
+  "--color-semantic-yellow-500": "color/semantic/yellow/500",
+  "--color-semantic-red-900": "color/semantic/red/900",
+  "--color-semantic-red-500": "color/semantic/red/500",
+  "--color-semantic-red-300": "color/semantic/red/300",
+  "--color-semantic-red-100": "color/semantic/red/100",
+  "--color-semantic-blue-500": "color/semantic/blue/500",
+  "--font-primary": "font/primary",
+  "--font-primary-fallback": "font/primary-fallback",
+  "--font-secondary": "font/secondary",
+  "--font-secondary-fallback": "font/secondary-fallback",
+  "--color-base-white-50": "color/base/white/50",
+  "--color-base-white-25": "color/base/white/25",
+  "--color-base-white-0": "color/base/white/0",
+  "--radius-xs": "radius/xs",
+  "--radius-sm": "radius/sm",
+  "--radius-pill": "radius/pill",
+  "--radius-focus": "radius/focus",
+  "--stroke-default": "stroke/default",
+  "--stroke-focus": "stroke/focus",
+  "--spacing-4xs": "space/4xs",
+  "--spacing-3xs": "space/3xs",
+  "--spacing-2xs": "space/2xs",
+  "--spacing-xs": "space/xs",
+  "--spacing-sm": "space/sm",
+  "--spacing-md": "space/md",
+  "--spacing-lg": "space/lg",
+  "--spacing-xl": "space/xl",
+  "--spacing-2xl": "space/2xl",
+  "--spacing-3xl": "space/3xl",
+  "--spacing-4xl": "space/4xl",
+  "--spacing-5xl": "space/5xl",
+  "--spacing-6xl": "space/6xl",
+  "--spacing-7xl": "space/7xl",
+  "--spacing-8xl": "space/8xl",
+  "--spacing-9xl": "space/9xl",
+  "--spacing-10xl": "space/10xl",
+  "--spacing-11xl": "space/11xl",
+  "--spacing-12xl": "space/12xl",
+  "--color-ui-content-primary": "ui/content/primary",
+  "--color-ui-content-secondary": "ui/content/secondary",
+  "--color-ui-content-disabled": "ui/content/disabled",
+  "--color-ui-background-default": "ui/background/default",
+  "--color-ui-border-default": "ui/border/default",
+  "--color-ui-background-surface": "ui/background/surface",
+  "--color-ui-focus": "ui/focus",
+  "--color-ui-link-breadcrumb-default": "ui/link/breadcrumb/default",
+  "--color-ui-scroll-thumb": "ui/scroll/thumb",
+  "--color-ui-link-breadcrumb-hover": "ui/link/breadcrumb/hover",
+  "--color-ui-link-breadcrumb-pressed": "ui/link/breadcrumb/pressed",
+  "--color-ui-link-breadcrumb-current": "ui/link/breadcrumb/current",
+  "--color-ui-scroll-track": "ui/scroll/track",
+  "--color-ui-link-default": "ui/link/default",
+  "--color-ui-link-hover": "ui/link/hover",
+  "--color-ui-link-pressed": "ui/link/pressed",
+  "--color-ui-link-disabled": "ui/link/disabled",
+  "--color-ui-link-selected": "ui/link/selected",
+  "--color-gradient-hard": "gradient/hard",
+  "--color-gradient-soft": "gradient/soft",
+  "--color-gradient-transparent": "gradient/transparent",
+  "--color-overlay-backdrop": "overlay/backdrop",
+  "--color-button-primary-fill-default": "button/primary/fill/default",
+  "--color-input-fill-default": "input/fill/default",
+  "--color-input-fill-hover": "input/fill/hover",
+  "--color-input-fill-focus": "input/fill/focus",
+  "--color-input-fill-error": "input/fill/error",
+  "--color-input-fill-disabled": "input/fill/disabled",
+  "--color-input-border-default": "input/border/default",
+  "--color-input-border-hover": "input/border/hover",
+  "--color-input-border-focus": "input/border/focus",
+  "--color-input-border-error": "input/border/error",
+  "--color-input-label-default": "input/label/default",
+  "--color-input-label-hover": "input/label/hover",
+  "--color-input-label-focus": "input/label/focus",
+  "--color-input-label-error": "input/label/error",
+  "--color-button-primary-fill-hover": "button/primary/fill/hover",
+  "--color-button-primary-fill-pressed": "button/primary/fill/pressed",
+  "--color-button-primary-fill-disabled": "button/primary/fill/disabled",
+  "--color-button-primary-content-default": "button/primary/content/default",
+  "--color-button-primary-content-hover": "button/primary/content/hover",
+  "--color-button-primary-content-pressed": "button/primary/content/pressed",
+  "--color-button-primary-content-disabled": "button/primary/content/disabled",
+  "--color-feedback-error-fill": "feedback/error/fill",
+  "--color-feedback-error-content": "feedback/error/content",
+  "--color-badge-primary-fill": "badge/primary/fill",
+  "--color-semantic-error": "semantic/error",
+  "--color-semantic-warning": "semantic/warning",
+  "--color-semantic-success": "semantic/success",
+  "--color-badge-primary-content": "badge/primary/content",
+  "--color-badge-sale-fill": "badge/sale/fill",
+  "--color-badge-sale-content": "badge/sale/content",
+  "--color-button-primary-border-default": "button/primary/border/default",
+  "--color-input-value-default": "input/value/default",
+  "--color-input-value-hover": "input/value/hover",
+  "--color-input-value-focus": "input/value/focus",
+  "--color-input-value-disabled": "input/value/disabled",
+  "--color-input-message-default": "input/message/default",
+  "--color-input-placeholder-default": "input/placeholder/default",
+  "--color-input-message-hover": "input/message/hover",
+  "--color-input-message-focus": "input/message/focus",
+  "--color-input-message-error": "input/message/error",
+  "--color-input-option-fill-default": "input/option/fill/default",
+  "--color-input-option-fill-hover": "input/option/fill/hover",
+  "--color-input-option-fill-active": "input/option/fill/active",
+  "--color-input-option-fill-disabled": "input/option/fill/disabled",
+  "--color-input-option-label-default": "input/option/label/default",
+  "--color-input-option-label-disabled": "input/option/label/disabled",
+  "--color-input-option-detail-default": "input/option/detail/default",
+  "--color-input-option-border-default": "input/option/border/default",
+  "--color-input-check-default": "input/check/default",
+  "--color-input-check-error": "input/check/error",
+  "--color-input-check-disabled": "input/check/disabled",
+  "--color-button-secondary-fill-default": "button/secondary/fill/default",
+  "--color-button-secondary-fill-hover": "button/secondary/fill/hover",
+  "--color-button-secondary-fill-pressed": "button/secondary/fill/pressed",
+  "--color-button-secondary-fill-disabled": "button/secondary/fill/disabled",
+  "--color-button-secondary-content-default": "button/secondary/content/default",
+  "--color-button-secondary-border-default": "button/secondary/border/default",
+  "--color-button-primary-border-hover": "button/primary/border/hover",
+  "--color-button-primary-border-pressed": "button/primary/border/pressed",
+  "--color-button-secondary-content-hover": "button/secondary/content/hover",
+  "--color-button-primary-border-disabled": "button/primary/border/disabled",
+  "--color-button-secondary-content-pressed": "button/secondary/content/pressed",
+  "--color-button-secondary-border-hover": "button/secondary/border/hover",
+  "--color-button-secondary-content-disabled": "button/secondary/content/disabled",
+  "--color-button-secondary-border-pressed": "button/secondary/border/pressed",
+  "--color-button-secondary-border-disabled": "button/secondary/border/disabled",
+  "--color-input-border-disabled": "input/border/disabled",
+  "--color-input-label-disabled": "input/label/disabled",
+  "--color-input-value-error": "input/value/error",
+  "--color-input-message-disabled": "input/message/disabled",
+  "--color-input-option-fill-focus": "input/option/fill/focus",
+  "--color-input-option-fill-error": "input/option/fill/error",
+  "--color-input-option-label-hover": "input/option/label/hover",
+  "--color-input-option-label-focus": "input/option/label/focus",
+  "--color-input-option-label-error": "input/option/label/error",
+  "--color-input-check-hover": "input/check/hover",
+  "--color-input-check-focus": "input/check/focus",
+  "--type-base": "type/base",
+  "--columns-mobile-gutter": "columns/mobile/gutter",
+  "--columns-grid": "columns/grid",
+  "--columns-overlay": "columns/overlay",
+  "--columns-mobile-overlay-gutter": "columns/mobile/overlay-gutter",
+  "--ease-micro": "motion/preset/micro/curve",
+  "--columns-mobile-margin": "columns/mobile/margin",
+  "--duration-micro": "motion/preset/micro/duration",
+  "--columns-tablet-gutter": "columns/tablet/gutter",
+  "--columns-tablet-overlay-gutter": "columns/tablet/overlay-gutter",
+  "--columns-tablet-margin": "columns/tablet/margin",
+  "--columns-desktop-gutter": "columns/desktop/gutter",
+  "--columns-desktop-overlay-gutter": "columns/desktop/overlay-gutter",
+  "--columns-desktop-margin": "columns/desktop/margin",
+  "--motion-timing-short": "motion/timing/short",
+  "--motion-timing-medium": "motion/timing/medium",
+  "--motion-timing-long": "motion/timing/long",
+  "--ease-move": "motion/preset/move/curve",
+  "--duration-move": "motion/preset/move/duration",
+  "--ease-overlay-in": "motion/preset/overlay/curve-in",
+  "--duration-overlay-in": "motion/preset/overlay/duration-in",
+  "--ease-overlay-out": "motion/preset/overlay/curve-out",
+  "--duration-overlay-out": "motion/preset/overlay/duration-out",
+  "--ease-loop": "motion/preset/loop/curve",
+  "--duration-loop": "motion/preset/loop/duration",
+  "--ease-reveal": "motion/preset/reveal/curve",
+  "--duration-reveal": "motion/preset/reveal/duration",
+  "--width-input-min": "width/input/min",
+  "--width-input-max": "width/input/max",
+  "--project-code-framework": "project/code/framework",
+  "--project-code-styling": "project/code/styling",
+  "--project-code-units": "project/code/units",
+  "--project-platform-ecommerce": "project/platform/ecommerce",
+  "--project-platform-cms": "project/platform/cms",
+  "--project-a11y-level": "project/a11y/level",
+  "--focus-ring-width": "focus/ring/width",
+  "--focus-ring-offset": "focus/ring/offset",
+  "--spacing-size-tap-min": "size/tap/min",
+  "--spacing-size-tap-preferred": "size/tap/preferred",
+  "--breakpoint-mobile-xs": "breakpoint/mobile/xs",
+  "--breakpoint-mobile-sm": "breakpoint/mobile/sm",
+  "--breakpoint-mobile-md": "breakpoint/mobile/md",
+  "--breakpoint-tablet-sm": "breakpoint/tablet/sm",
+  "--breakpoint-tablet-md": "breakpoint/tablet/md",
+  "--breakpoint-desktop-sm": "breakpoint/desktop/sm",
+  "--breakpoint-desktop-md": "breakpoint/desktop/md",
+  "--breakpoint-desktop-lg": "breakpoint/desktop/lg",
+  "--columns-max-width": "columns/max-width",
+  "--icon-size": "icon-size",
+  "--px-value": "px-value",
+  "--input-font-size": "input/font-size",
+  "--text-primary-72-100": "Primary/72_100",
+  "--text-primary-48-100": "Primary/48_100",
+  "--text-primary-38-100": "Primary/38_100",
+  "--text-primary-32-100": "Primary/32_100",
+  "--text-primary-24-120": "Primary/24_120",
+  "--text-secondary-16-120": "Secondary/16_120",
+  "--text-secondary-14-120": "Secondary/14_120",
+  "--text-secondary-12-120": "Secondary/12_120",
+  "--text-misc-14-100": "Misc/14_100",
+  "--text-misc-14-100-uc": "Misc/14_100_UC",
+  "--text-misc-12-100": "Misc/12_100",
+  "--text-misc-12-100-uc": "Misc/12_100_UC",
+  "--text-misc-inputswitch": "Misc/InputSwitch",
+  "--shadow-sm": "Shadow/Sm",
+  "texture-noise": "Texture/Noise"
+ },
+ "fromCode": [
+  {
+   "id": "demo-1",
+   "status": "done",
+   "at": "2026-11-27T06:43:57.730Z"
+  },
+  {
+   "id": "demo-2",
+   "status": "dismissed",
+   "at": "2026-11-27T06:43:58.448Z"
+  },
+  {
+   "id": "demo-3",
+   "status": "dismissed",
+   "at": "2026-11-27T06:43:58.931Z"
+  }
+ ],
+ "warnings": []
+}

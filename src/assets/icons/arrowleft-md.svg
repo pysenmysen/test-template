@@ -1,0 +1,10 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#arrowleft-md-clip0_13054_4348)">
+<path d="M15 8L1 8M8 1L1 8L8 15" stroke-linejoin="round" stroke="currentColor"/>
+</g>
+<defs>
+<clipPath id="arrowleft-md-clip0_13054_4348">
+<rect width="16" height="16" fill="currentColor" transform="translate(16 16) rotate(-180)"/>
+</clipPath>
+</defs>
+</svg>

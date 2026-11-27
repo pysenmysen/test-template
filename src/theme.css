@@ -1,1 +1,598 @@
-/* No export yet: in Figma, GrebFig › Foundations › Export › Download all, then npm run import. */
+/* src/theme.css from GrebFig (design/specs.json has the version and date). Export again when variables change; edit in Figma, not here. */
+
+@theme static {
+  --breakpoint-*: initial;
+  --color-base-black: #000000;
+  --color-base-gray-800: #202020;
+  --color-base-gray-700: #3e3e3e;
+  --color-base-gray-600: #595959;
+  --color-base-gray-400: #959595;
+  --color-base-gray-300: #d4d4d4;
+  --color-base-gray-200: #eaeaea;
+  --color-base-gray-100: #f7f7f7;
+  --color-base-white: #ffffff;
+  --color-brand-blue-blue: #0000ff;
+  --color-brand-blue-50: color-mix(in srgb, var(--color-brand-blue-blue) 50%, transparent);
+  --color-base-black-50: color-mix(in srgb, var(--color-base-black) 50%, transparent);
+  --color-base-black-25: color-mix(in srgb, var(--color-base-black) 25%, transparent);
+  --color-base-black-0: color-mix(in srgb, var(--color-base-black) 0%, transparent);
+  --color-semantic-green-500: #497a52;
+  --color-semantic-yellow-500: #dd9335;
+  --color-semantic-red-900: #2e1513;
+  --color-semantic-red-500: #bb271a;
+  --color-semantic-red-300: #ef7d73;
+  --color-semantic-red-100: #fbeceb;
+  --color-semantic-blue-500: #0066ff;
+  --font-primary: "Comic Sans MS", Helvetica, Arial, "Liberation Sans", sans-serif;
+  --font-secondary: Arial, Helvetica, "Liberation Sans", sans-serif;
+  --color-base-white-50: color-mix(in srgb, var(--color-base-white) 50%, transparent);
+  --color-base-white-25: color-mix(in srgb, var(--color-base-white) 25%, transparent);
+  --color-base-white-0: color-mix(in srgb, var(--color-base-white) 0%, transparent);
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-pill: 9999px;
+  --radius-focus: 2px;
+  --spacing-4xs: 0.125rem;
+  --spacing-3xs: 0.25rem;
+  --spacing-2xs: 0.375rem;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 0.75rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.25rem;
+  --spacing-xl: 1.5rem;
+  --spacing-2xl: 2rem;
+  --spacing-3xl: 2.5rem;
+  --spacing-4xl: 3rem;
+  --spacing-5xl: 3.5rem;
+  --spacing-6xl: 4rem;
+  --spacing-7xl: 4.5rem;
+  --spacing-8xl: 5rem;
+  --spacing-9xl: 6rem;
+  --spacing-10xl: 6.5rem;
+  --spacing-11xl: 7.5rem;
+  --spacing-12xl: 10rem;
+  --color-ui-content-primary: var(--color-base-black);
+  --color-ui-content-secondary: var(--color-base-gray-600);
+  --color-ui-content-disabled: var(--color-base-gray-400);
+  --color-ui-background-default: var(--color-base-white);
+  --color-ui-border-default: var(--color-base-gray-100);
+  --color-ui-background-surface: var(--color-base-gray-100);
+  --color-ui-focus: var(--color-semantic-blue-500);
+  --color-ui-link-breadcrumb-default: var(--color-base-gray-600);
+  --color-ui-scroll-thumb: var(--color-base-black-50);
+  --color-ui-link-breadcrumb-hover: var(--color-base-gray-700);
+  --color-ui-link-breadcrumb-pressed: var(--color-base-gray-800);
+  --color-ui-link-breadcrumb-current: var(--color-base-black);
+  --color-ui-scroll-track: var(--color-base-black-25);
+  --color-ui-link-default: var(--color-base-black);
+  --color-ui-link-hover: var(--color-base-gray-800);
+  --color-ui-link-pressed: var(--color-base-gray-700);
+  --color-ui-link-disabled: var(--color-base-gray-600);
+  --color-ui-link-selected: var(--color-ui-link-default);
+  --color-gradient-hard: var(--color-base-white);
+  --color-gradient-soft: var(--color-base-white-25);
+  --color-gradient-transparent: var(--color-base-white-0);
+  --color-overlay-backdrop: var(--color-base-black-25);
+  --color-button-primary-fill-default: var(--color-base-black);
+  --color-input-fill-default: var(--color-base-white);
+  --color-input-fill-hover: var(--color-input-fill-default);
+  --color-input-fill-focus: var(--color-input-fill-default);
+  --color-input-fill-error: var(--color-input-fill-default);
+  --color-input-fill-disabled: var(--color-base-gray-100);
+  --color-input-border-default: var(--color-base-gray-300);
+  --color-input-border-hover: var(--color-base-gray-400);
+  --color-input-border-focus: var(--color-base-gray-600);
+  --color-input-border-error: var(--color-semantic-red-500);
+  --color-input-label-default: var(--color-base-gray-600);
+  --color-input-label-hover: var(--color-input-label-default);
+  --color-input-label-focus: var(--color-input-label-default);
+  --color-input-label-error: var(--color-semantic-red-500);
+  --color-button-primary-fill-hover: var(--color-base-gray-800);
+  --color-button-primary-fill-pressed: var(--color-base-gray-700);
+  --color-button-primary-fill-disabled: var(--color-base-gray-600);
+  --color-button-primary-content-default: var(--color-base-white);
+  --color-button-primary-content-hover: var(--color-base-gray-200);
+  --color-button-primary-content-pressed: var(--color-button-primary-content-default);
+  --color-button-primary-content-disabled: var(--color-base-gray-400);
+  --color-feedback-error-fill: var(--color-semantic-red-100);
+  --color-feedback-error-content: var(--color-semantic-red-500);
+  --color-badge-primary-fill: var(--color-base-black);
+  --color-semantic-error: var(--color-semantic-red-500);
+  --color-semantic-warning: var(--color-semantic-yellow-500);
+  --color-semantic-success: var(--color-semantic-green-500);
+  --color-badge-primary-content: var(--color-base-white);
+  --color-badge-sale-fill: var(--color-semantic-red-500);
+  --color-badge-sale-content: var(--color-base-white);
+  --color-button-primary-border-default: var(--color-base-black);
+  --color-input-value-default: var(--color-base-black);
+  --color-input-value-hover: var(--color-input-value-default);
+  --color-input-value-focus: var(--color-input-value-default);
+  --color-input-value-disabled: var(--color-base-gray-600);
+  --color-input-message-default: var(--color-base-gray-600);
+  --color-input-placeholder-default: var(--color-base-gray-600);
+  --color-input-message-hover: var(--color-input-message-default);
+  --color-input-message-focus: var(--color-input-message-default);
+  --color-input-message-error: var(--color-semantic-red-500);
+  --color-input-option-fill-default: var(--color-input-fill-default);
+  --color-input-option-fill-hover: var(--color-base-gray-100);
+  --color-input-option-fill-active: var(--color-base-gray-300);
+  --color-input-option-fill-disabled: var(--color-base-gray-100);
+  --color-input-option-label-default: var(--color-input-value-default);
+  --color-input-option-label-disabled: var(--color-input-value-disabled);
+  --color-input-option-detail-default: var(--color-input-label-default);
+  --color-input-option-border-default: var(--color-base-gray-400);
+  --color-input-check-default: var(--color-ui-content-primary);
+  --color-input-check-error: var(--color-semantic-red-500);
+  --color-input-check-disabled: var(--color-base-gray-400);
+  --color-button-secondary-fill-default: var(--color-base-white);
+  --color-button-secondary-fill-hover: var(--color-base-gray-200);
+  --color-button-secondary-fill-pressed: var(--color-base-gray-300);
+  --color-button-secondary-fill-disabled: var(--color-base-gray-100);
+  --color-button-secondary-content-default: var(--color-base-black);
+  --color-button-secondary-border-default: var(--color-base-gray-400);
+  --color-button-primary-border-hover: var(--color-button-primary-border-default);
+  --color-button-primary-border-pressed: var(--color-button-primary-border-default);
+  --color-button-secondary-content-hover: var(--color-base-gray-800);
+  --color-button-primary-border-disabled: var(--color-base-gray-600);
+  --color-button-secondary-content-pressed: var(--color-base-gray-700);
+  --color-button-secondary-border-hover: var(--color-button-secondary-border-default);
+  --color-button-secondary-content-disabled: var(--color-base-gray-600);
+  --color-button-secondary-border-pressed: var(--color-button-secondary-border-default);
+  --color-button-secondary-border-disabled: var(--color-base-gray-200);
+  --color-input-border-disabled: var(--color-input-border-default);
+  --color-input-label-disabled: var(--color-input-label-default);
+  --color-input-value-error: var(--color-input-value-default);
+  --color-input-message-disabled: var(--color-input-message-default);
+  --color-input-option-fill-focus: var(--color-input-option-fill-default);
+  --color-input-option-fill-error: var(--color-input-option-fill-default);
+  --color-input-option-label-hover: var(--color-input-option-label-default);
+  --color-input-option-label-focus: var(--color-input-option-label-default);
+  --color-input-option-label-error: var(--color-input-option-label-default);
+  --color-input-check-hover: var(--color-input-check-default);
+  --color-input-check-focus: var(--color-input-check-default);
+  --ease-micro: ease-in;
+  --duration-micro: 100ms;
+  --ease-move: ease-in;
+  --duration-move: 300ms;
+  --ease-overlay-in: ease-in;
+  --duration-overlay-in: 400ms;
+  --ease-overlay-out: cubic-bezier(1, -0.006, 1, 1);
+  --duration-overlay-out: 200ms;
+  --ease-loop: linear;
+  --duration-loop: 200ms;
+  --ease-reveal: ease-in;
+  --duration-reveal: 600ms;
+  --spacing-size-tap-min: 1.5rem;
+  --spacing-size-tap-preferred: 2.75rem;
+  --breakpoint-mobile-xs: 0;
+  --breakpoint-mobile-sm: 20rem;
+  --breakpoint-mobile-md: 22.5rem;
+  --breakpoint-tablet-sm: 48rem;
+  --breakpoint-tablet-md: 64rem;
+  --breakpoint-desktop-sm: 80rem;
+  --breakpoint-desktop-md: 96rem;
+  --breakpoint-desktop-lg: 120rem;
+  --text-primary-72-100: 4.5rem;
+  --text-primary-72-100--line-height: 1;
+  --text-primary-72-100--letter-spacing: 0em;
+  --text-primary-72-100--font-weight: 400;
+  --text-primary-48-100: 3rem;
+  --text-primary-48-100--line-height: 1;
+  --text-primary-48-100--letter-spacing: 0em;
+  --text-primary-48-100--font-weight: 400;
+  --text-primary-38-100: 2.375rem;
+  --text-primary-38-100--line-height: 1;
+  --text-primary-38-100--letter-spacing: 0em;
+  --text-primary-38-100--font-weight: 400;
+  --text-primary-32-100: 2rem;
+  --text-primary-32-100--line-height: 1;
+  --text-primary-32-100--letter-spacing: 0em;
+  --text-primary-32-100--font-weight: 400;
+  --text-primary-24-120: 1.5rem;
+  --text-primary-24-120--line-height: 1.2;
+  --text-primary-24-120--letter-spacing: 0em;
+  --text-primary-24-120--font-weight: 400;
+  --text-secondary-16-120: 1rem;
+  --text-secondary-16-120--line-height: 1.2;
+  --text-secondary-16-120--letter-spacing: 0em;
+  --text-secondary-16-120--font-weight: 400;
+  --text-secondary-14-120: 0.875rem;
+  --text-secondary-14-120--line-height: 1.2;
+  --text-secondary-14-120--letter-spacing: 0em;
+  --text-secondary-14-120--font-weight: 400;
+  --text-secondary-12-120: 0.75rem;
+  --text-secondary-12-120--line-height: 1.2;
+  --text-secondary-12-120--letter-spacing: 0em;
+  --text-secondary-12-120--font-weight: 400;
+  --text-misc-14-100: 0.875rem;
+  --text-misc-14-100--line-height: 1;
+  --text-misc-14-100--letter-spacing: 0em;
+  --text-misc-14-100--font-weight: 400;
+  --text-misc-14-100-uc: 0.875rem;
+  --text-misc-14-100-uc--line-height: 1;
+  --text-misc-14-100-uc--letter-spacing: 0.02em;
+  --text-misc-14-100-uc--font-weight: 400;
+  --text-misc-12-100: 0.75rem;
+  --text-misc-12-100--line-height: 1;
+  --text-misc-12-100--letter-spacing: 0em;
+  --text-misc-12-100--font-weight: 400;
+  --text-misc-12-100-uc: 0.75rem;
+  --text-misc-12-100-uc--line-height: 1;
+  --text-misc-12-100-uc--letter-spacing: 0.02em;
+  --text-misc-12-100-uc--font-weight: 400;
+  --text-misc-inputswitch: var(--input-font-size);
+  --text-misc-inputswitch--line-height: 1;
+  --text-misc-inputswitch--letter-spacing: 0em;
+  --text-misc-inputswitch--font-weight: 400;
+  --shadow-sm: 0 4px 4px 0 var(--color-overlay-backdrop);
+}
+
+:root {
+  --stroke-default: 1px;
+  --stroke-focus: 1px;
+  --type-base: 16px;
+  --columns-mobile-gutter: 0.5rem;
+  --columns-grid: 24;
+  --columns-overlay: 12;
+  --columns-mobile-overlay-gutter: 0.5rem;
+  --columns-mobile-margin: 1rem;
+  --columns-tablet-gutter: 0.75rem;
+  --columns-tablet-overlay-gutter: 0.75rem;
+  --columns-tablet-margin: 1.25rem;
+  --columns-desktop-gutter: 1rem;
+  --columns-desktop-overlay-gutter: 1rem;
+  --columns-desktop-margin: 1.5rem;
+  --motion-timing-short: 150ms;
+  --motion-timing-medium: 500ms;
+  --motion-timing-long: 3000ms;
+  --width-input-min: 8.75rem;
+  --width-input-max: 62.5rem;
+  --focus-ring-width: var(--stroke-focus);
+  --focus-ring-offset: 2px;
+  --px-value: 0.5rem;
+  --input-font-size: 1rem;
+  --text-primary-48-100--paragraph-spacing: 0.125rem;
+  --text-primary-48-100--list-spacing: 0.125rem;
+  --text-secondary-16-120--paragraph-spacing: 0.5rem;
+  --text-secondary-16-120--list-spacing: 0.5rem;
+  --text-secondary-14-120--paragraph-spacing: 0.375rem;
+  --text-secondary-14-120--list-spacing: 0.375rem;
+  --text-secondary-12-120--paragraph-spacing: 0.25rem;
+  --text-secondary-12-120--list-spacing: 0.25rem;
+}
+
+/* themes › Light (default) */
+[data-theme="light"] {
+  --color-ui-content-primary: var(--color-base-black);
+  --color-ui-content-secondary: var(--color-base-gray-600);
+  --color-ui-content-disabled: var(--color-base-gray-400);
+  --color-ui-background-default: var(--color-base-white);
+  --color-ui-border-default: var(--color-base-gray-100);
+  --color-ui-background-surface: var(--color-base-gray-100);
+  --color-ui-focus: var(--color-semantic-blue-500);
+  --color-ui-link-breadcrumb-default: var(--color-base-gray-600);
+  --color-ui-scroll-thumb: var(--color-base-black-50);
+  --color-ui-link-breadcrumb-hover: var(--color-base-gray-700);
+  --color-ui-link-breadcrumb-pressed: var(--color-base-gray-800);
+  --color-ui-link-breadcrumb-current: var(--color-base-black);
+  --color-ui-scroll-track: var(--color-base-black-25);
+  --color-ui-link-default: var(--color-base-black);
+  --color-ui-link-hover: var(--color-base-gray-800);
+  --color-ui-link-pressed: var(--color-base-gray-700);
+  --color-ui-link-disabled: var(--color-base-gray-600);
+  --color-ui-link-selected: var(--color-ui-link-default);
+  --color-gradient-hard: var(--color-base-white);
+  --color-gradient-soft: var(--color-base-white-25);
+  --color-gradient-transparent: var(--color-base-white-0);
+  --color-overlay-backdrop: var(--color-base-black-25);
+  --color-button-primary-fill-default: var(--color-base-black);
+  --color-input-fill-default: var(--color-base-white);
+  --color-input-fill-hover: var(--color-input-fill-default);
+  --color-input-fill-focus: var(--color-input-fill-default);
+  --color-input-fill-error: var(--color-input-fill-default);
+  --color-input-fill-disabled: var(--color-base-gray-100);
+  --color-input-border-default: var(--color-base-gray-300);
+  --color-input-border-hover: var(--color-base-gray-400);
+  --color-input-border-focus: var(--color-base-gray-600);
+  --color-input-border-error: var(--color-semantic-red-500);
+  --color-input-label-default: var(--color-base-gray-600);
+  --color-input-label-hover: var(--color-input-label-default);
+  --color-input-label-focus: var(--color-input-label-default);
+  --color-input-label-error: var(--color-semantic-red-500);
+  --color-button-primary-fill-hover: var(--color-base-gray-800);
+  --color-button-primary-fill-pressed: var(--color-base-gray-700);
+  --color-button-primary-fill-disabled: var(--color-base-gray-600);
+  --color-button-primary-content-default: var(--color-base-white);
+  --color-button-primary-content-hover: var(--color-base-gray-200);
+  --color-button-primary-content-pressed: var(--color-button-primary-content-default);
+  --color-button-primary-content-disabled: var(--color-base-gray-400);
+  --color-feedback-error-fill: var(--color-semantic-red-100);
+  --color-feedback-error-content: var(--color-semantic-red-500);
+  --color-badge-primary-fill: var(--color-base-black);
+  --color-semantic-error: var(--color-semantic-red-500);
+  --color-semantic-warning: var(--color-semantic-yellow-500);
+  --color-semantic-success: var(--color-semantic-green-500);
+  --color-badge-primary-content: var(--color-base-white);
+  --color-badge-sale-fill: var(--color-semantic-red-500);
+  --color-badge-sale-content: var(--color-base-white);
+  --color-button-primary-border-default: var(--color-base-black);
+  --color-input-value-default: var(--color-base-black);
+  --color-input-value-hover: var(--color-input-value-default);
+  --color-input-value-focus: var(--color-input-value-default);
+  --color-input-value-disabled: var(--color-base-gray-600);
+  --color-input-message-default: var(--color-base-gray-600);
+  --color-input-placeholder-default: var(--color-base-gray-600);
+  --color-input-message-hover: var(--color-input-message-default);
+  --color-input-message-focus: var(--color-input-message-default);
+  --color-input-message-error: var(--color-semantic-red-500);
+  --color-input-option-fill-default: var(--color-input-fill-default);
+  --color-input-option-fill-hover: var(--color-base-gray-100);
+  --color-input-option-fill-active: var(--color-base-gray-300);
+  --color-input-option-fill-disabled: var(--color-base-gray-100);
+  --color-input-option-label-default: var(--color-input-value-default);
+  --color-input-option-label-disabled: var(--color-input-value-disabled);
+  --color-input-option-detail-default: var(--color-input-label-default);
+  --color-input-option-border-default: var(--color-base-gray-400);
+  --color-input-check-default: var(--color-ui-content-primary);
+  --color-input-check-error: var(--color-semantic-red-500);
+  --color-input-check-disabled: var(--color-base-gray-400);
+  --color-button-secondary-fill-default: var(--color-base-white);
+  --color-button-secondary-fill-hover: var(--color-base-gray-200);
+  --color-button-secondary-fill-pressed: var(--color-base-gray-300);
+  --color-button-secondary-fill-disabled: var(--color-base-gray-100);
+  --color-button-secondary-content-default: var(--color-base-black);
+  --color-button-secondary-border-default: var(--color-base-gray-400);
+  --color-button-primary-border-hover: var(--color-button-primary-border-default);
+  --color-button-primary-border-pressed: var(--color-button-primary-border-default);
+  --color-button-secondary-content-hover: var(--color-base-gray-800);
+  --color-button-primary-border-disabled: var(--color-base-gray-600);
+  --color-button-secondary-content-pressed: var(--color-base-gray-700);
+  --color-button-secondary-border-hover: var(--color-button-secondary-border-default);
+  --color-button-secondary-content-disabled: var(--color-base-gray-600);
+  --color-button-secondary-border-pressed: var(--color-button-secondary-border-default);
+  --color-button-secondary-border-disabled: var(--color-base-gray-200);
+  --color-input-border-disabled: var(--color-input-border-default);
+  --color-input-label-disabled: var(--color-input-label-default);
+  --color-input-value-error: var(--color-input-value-default);
+  --color-input-message-disabled: var(--color-input-message-default);
+  --color-input-option-fill-focus: var(--color-input-option-fill-default);
+  --color-input-option-fill-error: var(--color-input-option-fill-default);
+  --color-input-option-label-hover: var(--color-input-option-label-default);
+  --color-input-option-label-focus: var(--color-input-option-label-default);
+  --color-input-option-label-error: var(--color-input-option-label-default);
+  --color-input-check-hover: var(--color-input-check-default);
+  --color-input-check-focus: var(--color-input-check-default);
+  --shadow-sm: 0 4px 4px 0 var(--color-overlay-backdrop);
+}
+
+/* themes › Dark */
+[data-theme="dark"] {
+  --color-ui-content-primary: var(--color-base-white);
+  --color-ui-content-secondary: var(--color-base-gray-400);
+  --color-ui-content-disabled: var(--color-base-gray-600);
+  --color-ui-background-default: var(--color-base-black);
+  --color-ui-border-default: var(--color-base-white-25);
+  --color-ui-background-surface: var(--color-base-gray-800);
+  --color-ui-link-breadcrumb-default: var(--color-base-gray-300);
+  --color-ui-scroll-thumb: var(--color-base-white-50);
+  --color-ui-link-breadcrumb-hover: var(--color-base-gray-200);
+  --color-ui-link-breadcrumb-pressed: var(--color-base-gray-100);
+  --color-ui-link-breadcrumb-current: var(--color-base-white);
+  --color-ui-scroll-track: var(--color-base-white-25);
+  --color-ui-link-default: var(--color-base-white);
+  --color-ui-link-hover: var(--color-base-gray-100);
+  --color-ui-link-pressed: var(--color-base-gray-200);
+  --color-ui-link-disabled: var(--color-base-gray-400);
+  --color-gradient-hard: var(--color-base-black);
+  --color-gradient-soft: var(--color-base-black-25);
+  --color-gradient-transparent: var(--color-base-black-0);
+  --color-overlay-backdrop: var(--color-base-white-25);
+  --color-button-primary-fill-default: var(--color-base-white);
+  --color-input-fill-default: var(--color-base-black);
+  --color-input-fill-disabled: var(--color-base-gray-600);
+  --color-input-border-default: var(--color-base-white-25);
+  --color-input-border-hover: var(--color-base-white-50);
+  --color-input-border-focus: var(--color-base-white);
+  --color-input-border-error: var(--color-semantic-red-300);
+  --color-input-label-default: var(--color-base-gray-100);
+  --color-input-label-error: var(--color-semantic-red-300);
+  --color-button-primary-fill-hover: var(--color-base-gray-100);
+  --color-button-primary-fill-pressed: var(--color-base-gray-200);
+  --color-button-primary-fill-disabled: var(--color-base-gray-300);
+  --color-button-primary-content-default: var(--color-base-black);
+  --color-button-primary-content-hover: var(--color-base-gray-800);
+  --color-button-primary-content-disabled: var(--color-base-gray-700);
+  --color-feedback-error-fill: var(--color-semantic-red-900);
+  --color-feedback-error-content: var(--color-semantic-red-100);
+  --color-badge-primary-fill: var(--color-base-white);
+  --color-badge-primary-content: var(--color-base-black);
+  --color-badge-sale-fill: var(--color-base-white);
+  --color-badge-sale-content: var(--color-semantic-red-500);
+  --color-button-primary-border-default: var(--color-base-white);
+  --color-input-value-default: var(--color-base-white);
+  --color-input-value-disabled: var(--color-base-gray-100);
+  --color-input-message-default: var(--color-base-gray-100);
+  --color-input-placeholder-default: var(--color-base-gray-400);
+  --color-input-message-error: var(--color-semantic-red-300);
+  --color-input-option-fill-default: var(--color-base-black);
+  --color-input-option-fill-hover: var(--color-base-gray-600);
+  --color-input-option-fill-active: var(--color-base-gray-400);
+  --color-input-option-fill-disabled: var(--color-input-option-fill-default);
+  --color-input-option-border-default: var(--color-base-gray-100);
+  --color-input-check-error: var(--color-semantic-red-300);
+  --color-button-secondary-fill-default: var(--color-base-black);
+  --color-button-secondary-fill-hover: var(--color-base-gray-800);
+  --color-button-secondary-fill-pressed: var(--color-base-gray-700);
+  --color-button-secondary-fill-disabled: var(--color-base-gray-600);
+  --color-button-secondary-content-default: var(--color-base-white);
+  --color-button-secondary-border-default: var(--color-base-gray-600);
+  --color-button-secondary-content-hover: var(--color-base-gray-200);
+  --color-button-primary-border-disabled: var(--color-base-gray-100);
+  --color-button-secondary-content-pressed: var(--color-base-gray-300);
+  --color-button-secondary-content-disabled: var(--color-base-gray-400);
+  --color-button-secondary-border-disabled: var(--color-base-gray-800);
+  --color-ui-link-selected: var(--color-ui-link-default);
+  --color-input-fill-hover: var(--color-input-fill-default);
+  --color-input-fill-focus: var(--color-input-fill-default);
+  --color-input-fill-error: var(--color-input-fill-default);
+  --color-input-label-hover: var(--color-input-label-default);
+  --color-input-label-focus: var(--color-input-label-default);
+  --color-button-primary-content-pressed: var(--color-button-primary-content-default);
+  --color-input-value-hover: var(--color-input-value-default);
+  --color-input-value-focus: var(--color-input-value-default);
+  --color-input-message-hover: var(--color-input-message-default);
+  --color-input-message-focus: var(--color-input-message-default);
+  --color-input-option-label-default: var(--color-input-value-default);
+  --color-input-option-label-disabled: var(--color-input-value-disabled);
+  --color-input-option-detail-default: var(--color-input-label-default);
+  --color-input-check-default: var(--color-ui-content-primary);
+  --color-button-primary-border-hover: var(--color-button-primary-border-default);
+  --color-button-primary-border-pressed: var(--color-button-primary-border-default);
+  --color-button-secondary-border-hover: var(--color-button-secondary-border-default);
+  --color-button-secondary-border-pressed: var(--color-button-secondary-border-default);
+  --color-input-border-disabled: var(--color-input-border-default);
+  --color-input-label-disabled: var(--color-input-label-default);
+  --color-input-value-error: var(--color-input-value-default);
+  --color-input-message-disabled: var(--color-input-message-default);
+  --color-input-option-fill-focus: var(--color-input-option-fill-default);
+  --color-input-option-fill-error: var(--color-input-option-fill-default);
+  --color-input-option-label-hover: var(--color-input-option-label-default);
+  --color-input-option-label-focus: var(--color-input-option-label-default);
+  --color-input-option-label-error: var(--color-input-option-label-default);
+  --color-input-check-hover: var(--color-input-check-default);
+  --color-input-check-focus: var(--color-input-check-default);
+  --shadow-sm: 0 4px 4px 0 var(--color-overlay-backdrop);
+}
+
+/* icon-size › Xs */
+[data-icon-size="xs"] {
+  --px-value: 0.5rem;
+}
+
+/* icon-size › Sm */
+[data-icon-size="sm"] {
+  --px-value: 0.75rem;
+}
+
+/* icon-size › Md */
+[data-icon-size="md"] {
+  --px-value: 1rem;
+}
+
+/* icon-size › Lg */
+[data-icon-size="lg"] {
+  --px-value: 1.25rem;
+}
+
+/* icon-size › Xl */
+[data-icon-size="xl"] {
+  --px-value: 1.5rem;
+}
+
+/* icon-size › 2xl */
+[data-icon-size="2xl"] {
+  --px-value: 2rem;
+}
+
+/* icon-size › 3xl */
+[data-icon-size="3xl"] {
+  --px-value: 2.5rem;
+}
+
+/* device-switch › Desktop */
+@media (width >= 80rem) {
+  :root {
+    --input-font-size: 0.875rem;
+    --text-misc-inputswitch: var(--input-font-size);
+  }
+}
+
+@utility text-primary-72-100 {
+  font-family: var(--font-primary);
+}
+
+@utility text-primary-48-100 {
+  font-family: var(--font-primary);
+}
+
+@utility text-primary-38-100 {
+  font-family: var(--font-primary);
+}
+
+@utility text-primary-32-100 {
+  font-family: var(--font-primary);
+}
+
+@utility text-primary-24-120 {
+  font-family: var(--font-primary);
+}
+
+@utility text-secondary-16-120 {
+  font-family: var(--font-secondary);
+}
+
+@utility text-secondary-14-120 {
+  font-family: var(--font-secondary);
+}
+
+@utility text-secondary-12-120 {
+  font-family: var(--font-secondary);
+}
+
+@utility text-misc-14-100 {
+  font-family: var(--font-secondary);
+}
+
+@utility text-misc-14-100-uc {
+  font-family: var(--font-secondary);
+  text-transform: uppercase;
+}
+
+@utility text-misc-12-100 {
+  font-family: var(--font-secondary);
+}
+
+@utility text-misc-12-100-uc {
+  font-family: var(--font-secondary);
+  text-transform: uppercase;
+}
+
+@utility text-misc-inputswitch {
+  font-family: var(--font-secondary);
+}
+
+@utility texture-noise {
+  position: relative;
+  &::after { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.25'/%3E%3C/svg%3E"); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition-property: opacity !important; animation: none !important; }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@utility grid-rows-0fr {
+  grid-template-rows: 0fr;
+}
+
+@utility grid-rows-1fr {
+  grid-template-rows: 1fr;
+}
+
+@utility clip-focus-margin {
+  overflow: clip;
+  overflow-clip-margin: var(--focus-ring-offset);
+}
+
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-ui-scroll-thumb) var(--color-ui-scroll-track);
+  }
+}
+
+/* Not exported (no CSS value): columns/max-width, icon-size */
